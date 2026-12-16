@@ -28,3 +28,14 @@ h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;
 .gt-logo{display:block;position:absolute;left:50%;top:2px;transform:translateX(-50%);z-index:2;width:120px;height:120px;background:url(../images/flash/capra-emblema.webp) center/contain no-repeat}
 .gt-hero .gt-arco,.gt-hero .gt-star{display:none}.gt-hero{padding-top:6rem}
 @media(max-width:600px){.gt-logo{width:76px;height:76px}.gt-hero{padding-top:4rem}}
+/* BLOG E ARTICOLI DARK */
+.cl{--cl-ink:#e8e4da!important;--cl-mute:#bdb6aa!important;--cl-line:#4a3a35!important;--cl-acc:#d9665a!important}
+.cl-item,.blog-item{background:#0d0b0a!important;border-color:#4a3a35!important}
+.cl-img,.blog-img{background:#000!important}
+.cl-meta{color:#a49d92!important}
+.cl-h1,.cl-title,.blog-title{font-family:'Grenze Gotisch',serif!important;color:#e8e4da!important}
+.blog-excerpt,.blog-meta,.blog-tag{color:#bdb6aa!important}
+.cl-topics a,.blog-cat,.page__taxonomy-item,.page__content .btn,.page__share .btn,.pagination--pager,.pagination a,.pagination button{background:#15100f!important;border:1px solid #8a5a52!important;color:#f4efe4!important;text-shadow:none}
+.cl-topics a.on,.cl-topics a:hover,.blog-cat:hover,.page__taxonomy-item:hover,.page__share .btn:hover,.pagination--pager:hover,.pagination a:hover,.pagination button:hover{background:#9b1c1c!important;border-color:#c0392b!important;color:#fff!important}
+.page__meta,.page__taxonomy,.page__share-title,.page__related-title,.archive__item-excerpt{color:#bdb6aa!important}
+.page__content,.page__related,.page__share,.page__footer,.pagination--pager{border-color:#3a2a26!important}
