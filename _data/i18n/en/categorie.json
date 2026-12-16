@@ -4,15 +4,19 @@
     "descrizione": "News, insights and behind the scenes"
   },
   {
-    "nome": "Guides",
-    "descrizione": "Step-by-step instructions, explained simply."
-  },
-  {
-    "nome": "News",
-    "descrizione": "Updates and news from the site."
-  },
-  {
     "nome": "Sigils",
     "descrizione": "The sigils of the 72 spirits of the Goetia."
+  },
+  {
+    "nome": "The Goetia",
+    "descrizione": "History, parts and tools of the Goetia."
+  },
+  {
+    "nome": "Symbols",
+    "descrizione": "The meaning of esoteric symbols."
+  },
+  {
+    "nome": "Tattoos",
+    "descrizione": "Subjects, meanings and tattoo care."
   }
 ]

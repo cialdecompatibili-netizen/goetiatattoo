@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-guide
-title: "Guide"
-permalink: /blog/guide/
-categoria: "Guide"
+ref: cat-goetia
+title: "Goetia"
+permalink: /blog/goetia/
+categoria: "Goetia"
 author_profile: false
 classes: wide
 ---

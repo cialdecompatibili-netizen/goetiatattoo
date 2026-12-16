@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-novita
-title: "Novità"
-permalink: /blog/novita/
-categoria: "Novità"
+ref: cat-tatuaggi
+title: "Tatuaggi"
+permalink: /blog/tatuaggi/
+categoria: "Tatuaggi"
 author_profile: false
 classes: wide
 ---

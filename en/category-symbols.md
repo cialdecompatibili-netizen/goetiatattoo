@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-novita
-title: "News"
-permalink: /en/blog/news/
-categoria: "News"
+ref: cat-simboli
+title: "Symbols"
+permalink: /en/blog/symbols/
+categoria: "Symbols"
 author_profile: false
 classes: wide
 lang: en

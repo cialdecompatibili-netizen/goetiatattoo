@@ -4,15 +4,19 @@
     "descrizione": "Novita', approfondimenti e dietro le quinte"
   },
   {
-    "nome": "Guide",
-    "descrizione": "Istruzioni passo passo, spiegate semplici."
-  },
-  {
-    "nome": "Novità",
-    "descrizione": "Aggiornamenti e notizie dal sito."
-  },
-  {
     "nome": "Sigilli",
     "descrizione": "I sigilli dei 72 spiriti della Goetia."
+  },
+  {
+    "nome": "Goetia",
+    "descrizione": "Storia, parti e strumenti della Goetia."
+  },
+  {
+    "nome": "Simboli",
+    "descrizione": "Il significato dei simboli esoterici."
+  },
+  {
+    "nome": "Tatuaggi",
+    "descrizione": "Soggetti, significati e cura del tatuaggio."
   }
 ]
