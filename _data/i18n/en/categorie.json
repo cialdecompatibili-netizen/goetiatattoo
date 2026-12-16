@@ -10,5 +10,9 @@
   {
     "nome": "News",
     "descrizione": "Updates and news from the site."
+  },
+  {
+    "nome": "Sigils",
+    "descrizione": "The sigils of the 72 spirits of the Goetia."
   }
 ]
