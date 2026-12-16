@@ -45,3 +45,7 @@ h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;
 .article-auto-toc a{color:#d9665a!important}
 .page__related .archive__item-excerpt,.page__related .page__meta{color:#bdb6aa!important}
 .page__related .archive__item-teaser{background:#000!important}
+
+/* NOME SITO GOTICO */
+.nv-header .nv__brand{font-family:'Grenze Gotisch',serif!important;font-size:1.55rem!important;font-weight:700;letter-spacing:.04em!important;text-transform:none!important}
+@media(max-width:600px){.nv-header .nv__brand{font-size:1.05rem!important;gap:.35rem}.nv-header .nv__logo{width:28px;height:28px}}
