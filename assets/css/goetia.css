@@ -49,3 +49,5 @@ h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;
 /* NOME SITO GOTICO */
 .nv-header .nv__brand{font-family:'Grenze Gotisch',serif!important;font-size:1.55rem!important;font-weight:700;letter-spacing:.04em!important;text-transform:none!important}
 @media(max-width:600px){.nv-header .nv__brand{font-size:1.05rem!important;gap:.35rem}.nv-header .nv__logo{width:28px;height:28px}}
+
+.nv-header .nv__brand{font-size:1.2rem!important;line-height:34px!important;height:auto}
