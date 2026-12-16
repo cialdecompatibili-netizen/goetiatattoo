@@ -30,3 +30,7 @@ h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;
 .masthead .masthead__menu{flex:1 0 100%}
 .gt-hero .gt-arco,.gt-hero .gt-star{display:none}
 @media(max-width:600px){.masthead::before{width:28px;height:28px;margin-top:8px}.masthead .masthead__inner-wrap::before{width:88px;height:110px}}
+/* emblema generato: sostituisce stella + capra ritagliata */
+.masthead::before{display:none}
+.masthead .masthead__inner-wrap::before{width:180px;height:180px;margin:6px auto 4px;background:url(../images/flash/capra-emblema.webp) center/contain no-repeat;border:0;border-radius:0;box-shadow:none}
+@media(max-width:600px){.masthead .masthead__inner-wrap::before{width:130px;height:130px}}
