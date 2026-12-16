@@ -65,7 +65,7 @@
 =====================================================================================
 {%- endcomment -%}
 {%- if i18n -%}{%- assign nv_items = i18n.navigation.main -%}{%- else -%}{%- assign nv_items = site.data.navigation.main -%}{%- endif -%}
-<header class="nv-header">
+<header class="nv-header"><a class="gt-logo" href="{{ lg_home | relative_url }}" aria-label="Home"></a>
   <nav id="site-nav" class="nv" aria-label="Menu principale">
     <div class="nv__inner">
       <a class="nv__brand" href="{{ lg_home | relative_url }}"><img class="nv__logo" src="{{ '/assets/images/logo-72.png' | relative_url }}" alt="" width="34" height="34">{{ site.masthead_title | default: site_name }}</a>
