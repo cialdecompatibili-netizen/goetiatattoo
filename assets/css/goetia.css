@@ -39,3 +39,9 @@ h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;
 .cl-topics a.on,.cl-topics a:hover,.blog-cat:hover,.page__taxonomy-item:hover,.page__share .btn:hover,.pagination--pager:hover,.pagination a:hover,.pagination button:hover{background:#9b1c1c!important;border-color:#c0392b!important;color:#fff!important}
 .page__meta,.page__taxonomy,.page__share-title,.page__related-title,.archive__item-excerpt{color:#bdb6aa!important}
 .page__content,.page__related,.page__share,.page__footer,.pagination--pager{border-color:#3a2a26!important}
+/* INDICE e CORRELATI DARK */
+.article-auto-toc,.article-auto-toc__title,.page__related .archive__item,.has-postside .page__related .archive__item{background:#0d0b0a!important;border-color:#4a3a35!important;color:#e8e4da!important}
+.article-auto-toc__title,.page__related-title,.page__related .archive__item-title,.page__related .archive__item-title a{color:#e8e4da!important}
+.article-auto-toc a{color:#d9665a!important}
+.page__related .archive__item-excerpt,.page__related .page__meta{color:#bdb6aa!important}
+.page__related .archive__item-teaser{background:#000!important}
