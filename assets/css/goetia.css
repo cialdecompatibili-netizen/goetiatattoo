@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=EB+Garamond:wght@400;600&display=swap');
+html,body,.masthead,.greedy-nav,.page__footer,.page__footer footer,.page__footer-follow,.page__footer-copyright,#main{background:#000!important;color:#e8e4da!important;border-color:#2a2420!important}
+body,.page__content{font-family:'EB Garamond',Georgia,serif!important}
+h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;color:#e8e4da!important;letter-spacing:.01em}
+.gt{max-width:1000px;margin:0 auto;padding:3rem 1.2rem;text-align:center;font-size:1.15rem}
+.gt h1{font-size:clamp(2.6rem,9vw,5rem);margin:1.2rem 0 .4rem;line-height:1}
+.gt h2{font-size:2.6rem;border:0;margin:0 0 .6rem}
+.gt p{max-width:38em;margin:0 auto 1rem}
+.gt-hero{padding-top:1.5rem}
+.gt-star{width:64px;height:64px;fill:none;stroke:#b3261e;stroke-width:2.5;margin:0 auto .8rem;display:block}
+.gt-arco{width:min(380px,82vw);margin:0 auto;padding:10px;border:1px solid #9b1c1c;border-radius:50% 50% 4px 4px/34% 34% 4px 4px;box-shadow:0 0 70px rgba(155,28,28,.35)}
+.gt-arco img,.gt-flash img{display:block;width:100%;filter:sepia(.25) contrast(1.08) brightness(.93)}
+.gt-arco img{border-radius:50% 50% 2px 2px/34% 34% 2px 2px}
+.gt-btn{display:inline-block;margin:.4rem;padding:.7rem 1.5rem;background:#9b1c1c;border:1px solid #9b1c1c;color:#f4efe4!important;text-decoration:none!important}
+.gt-btn.gt-o{background:transparent}
+.gt-btn:hover,.gt-btn:focus-visible{background:#c0392b;outline:2px solid #e8e4da}
+.gt-flash{display:flex;flex-wrap:wrap;justify-content:center;gap:1.2rem;margin-top:1.5rem}
+.gt-flash figure{width:210px;margin:0;padding:8px;background:#0d0b0a;border:1px solid #3a2a26;display:flex;flex-direction:column}
+.gt-flash img{height:240px;object-fit:contain;background:#f1eee4}
+.gt-flash figcaption{font-family:'Grenze Gotisch',serif;font-size:1.3rem;padding-top:.4rem}
+.gt-libro{border-top:1px solid #3a2a26;border-bottom:1px solid #3a2a26}
+.gt ol{list-style:none;padding:0;max-width:34em;margin:0 auto 1.5rem}
+.gt li{margin:.8rem 0}
+@media(max-width:480px){.gt-flash figure{width:44%}.gt-flash img{height:180px}}
