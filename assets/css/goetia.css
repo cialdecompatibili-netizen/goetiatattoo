@@ -53,6 +53,6 @@ h1,h2,h3,.site-title{font-family:'Grenze Gotisch','EB Garamond',serif!important;
 .nv-header .nv__brand{font-size:1.2rem!important;line-height:34px!important;height:auto}
 
 /* RIGA MENU CON VUOTO DIETRO LA CAPRA (trasparente): la riga non passa piu' sopra il logo. Per annullare: cancellare da qui in giu' */
-.nv-header{--gt-gap:68px;border-bottom:0!important}
+.nv-header{--gt-gap:51px;border-bottom:0!important}
 .nv-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;pointer-events:none;background:linear-gradient(90deg,#e8e8e8 calc(50% - var(--gt-gap)),transparent calc(50% - var(--gt-gap)),transparent calc(50% + var(--gt-gap)),#e8e8e8 calc(50% + var(--gt-gap)))}
-@media(max-width:600px){.nv-header{--gt-gap:42px}}
+@media(max-width:600px){.nv-header{--gt-gap:33px}}
