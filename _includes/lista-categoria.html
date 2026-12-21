@@ -21,6 +21,7 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
   {%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
 {%- endif -%}
 {%- assign posts_l = site.posts | where: "lang", page.lang -%}
+{%- if cat_nome == "Sigilli" or cat_nome == "Sigils" -%}{%- assign posts_l = posts_l | reverse -%}{%- endif -%}
 {%- assign cdat_all = site.data.i18n[L].categorie | default: site.data.categorie -%}
 {%- assign cdata = cdat_all | where: "nome", cat_nome | first -%}
 {%- assign n = 0 -%}

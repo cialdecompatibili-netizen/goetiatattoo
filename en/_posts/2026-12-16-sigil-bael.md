@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Bael: the sigil of the first spirit"
+title: "Bael"
 date: 2026-12-16
 lang: en
 locale: en
@@ -12,7 +12,7 @@ categories:
 header:
   teaser: "/assets/images/blog/sigillo-bael.webp"
   teaser_alt: "Sigil of Bael"
-seo_title: "Bael: the sigil of the first spirit - Goetia Tattoo Studio"
+seo_title: "Bael"
 seo_title_exact: true
 seo_description: "The first of the 72 Goetia spirits: the sigil, its meaning and a tattoo idea."
 tr: tradotto

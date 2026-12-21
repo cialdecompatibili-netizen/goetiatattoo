@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Bael: il sigillo del primo spirito"
+title: "Bael"
 date: 2026-12-16
 permalink: /blog/sigilli/sigillo-bael/
 ref: sigillo-bael
@@ -10,7 +10,7 @@ categories:
 header:
   teaser: "/assets/images/blog/sigillo-bael.webp"
   teaser_alt: "Sigillo di Bael"
-seo_title: "Bael: il sigillo del primo spirito - Goetia Tattoo Studio"
+seo_title: "Bael"
 seo_title_exact: true
 seo_description: "Il primo dei 72 spiriti della Goetia: il sigillo, il significato e l'idea per un tatuaggio."
 ---
