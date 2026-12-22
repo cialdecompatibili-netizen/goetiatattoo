@@ -9,7 +9,7 @@ NOTA: i testi di questo include sono in italiano fisso e NON passano da ui-text.
     testo="..."   -> frase della striscia mini (facoltativa)
   Il messaggio WhatsApp parte gia' compilato con il nome del servizio.
 {%- endcomment -%}
-{%- assign sv_msg = "Buongiorno, vorrei un sopralluogo gratuito e un preventivo per: " | append: page.title | append: "." -%}
+{%- assign sv_msg = "Buongiorno, vorrei informazioni e un preventivo per: " | append: page.title | append: "." -%}
 {%- assign sv_wa = "https://wa.me/" | append: site.whatsapp | append: "?text=" | append: sv_msg | url_encode -%}
 {%- if site.whatsapp == "" -%}{%- assign sv_wa = "#" -%}{%- endif -%}
 {%- unless sv_css_done -%}
@@ -50,8 +50,8 @@ NOTA: i testi di questo include sono in italiano fisso e NON passano da ui-text.
 </div>
 {%- else -%}
 <aside class="sv-cta" aria-label="Richiedi un preventivo">
-  <p class="sv-cta__title">Parliamone: sopralluogo gratuito, preventivo chiaro</p>
-  <p>Il modo più veloce è WhatsApp: scrivici cosa c'è da fare e allega 2 o 3 foto del punto (anche scattate da terra). Ti diciamo subito come procedere, senza impegno.</p>
+  <p class="sv-cta__title">Parliamone: raccontaci la tua idea</p>
+  <p>Scrivici la tua idea su WhatsApp e allega 2 o 3 immagini di riferimento o del punto da tatuare. Ti diciamo come procedere, senza impegno.</p>
   <div class="sv-cta__row">
     <a class="sv-btn sv-btn--wa" href="{{ sv_wa }}" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
     <a class="sv-btn sv-btn--tel" href="{% if site.whatsapp != '' %}tel:+{{ site.whatsapp }}{% else %}#{% endif %}">{% if site.whatsapp != '' %}Chiama +{{ site.whatsapp }}{% else %}Chiama (numero in arrivo){% endif %}</a>
