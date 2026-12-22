@@ -4,7 +4,7 @@ title: "Agares"
 date: 2026-12-21
 permalink: /blog/sigilli/sigillo-agares/
 ref: sigillo-agares
-excerpt: "Il secondo dei 72 spiriti della Goetia: il sigillo, il significato e l’idea per un tatuaggio."
+excerpt: "Il duca sul coccodrillo che riporta indietro chi fugge: per i ritorni."
 categories:
   - Sigilli
 header:
@@ -12,7 +12,7 @@ header:
   teaser_alt: "Sigillo di Agares"
 seo_title: "Agares"
 seo_title_exact: true
-seo_description: "Il secondo dei 72 spiriti della Goetia: il sigillo, il significato e l’idea per un tatuaggio."
+seo_description: "Il duca sul coccodrillo che riporta indietro chi fugge: per i ritorni."
 ---
 
 ## Chi è Agares
@@ -30,5 +30,9 @@ Il sigillo è la “firma” grafica dello spirito: nella pratica descritta dal 
 ## Come tatuaggio
 
 Un disegno di linee sottili, adatto a un lavoro in solo nero su avambraccio, polpaccio o scapola. Chi lo sceglie può legarlo all’idea del ritorno, delle lingue e della conoscenza.
+
+## Perché tatuarlo
+
+Il duca sul coccodrillo che riporta indietro chi fugge: per i ritorni.
 
 *Contenuto storico e simbolico: non ci sono prove che sigilli o riti abbiano effetti reali.*

@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-zepar/
 ref: sigillo-zepar
-excerpt: "Goetia spirit no. 16: the sigil of Zepar as a tattoo idea."
+excerpt: "A soldier in red apparel who inspires love."
 categories:
   - Sigils
 header:
@@ -14,12 +14,16 @@ header:
   teaser_alt: "Sigil of Zepar"
 seo_title: "Zepar"
 seo_title_exact: true
-seo_description: "Goetia spirit no. 16: the sigil of Zepar as a tattoo idea."
+seo_description: "A soldier in red apparel who inspires love."
 tr: tradotto
 ---
 
 ## Who Zepar is
 
 Zepar is spirit no. 16 of the 72 listed in the **Ars Goetia**. The text calls this spirit a duke, commanding 26 legions. A soldier in red apparel who inspires love.
+
+## Why ink it
+
+A soldier in red apparel who inspires love.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*

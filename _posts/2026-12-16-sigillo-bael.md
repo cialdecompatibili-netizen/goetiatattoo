@@ -4,7 +4,7 @@ title: "Bael"
 date: 2026-12-16
 permalink: /blog/sigilli/sigillo-bael/
 ref: sigillo-bael
-excerpt: "Il primo dei 72 spiriti della Goetia: il sigillo, il significato e l'idea per un tatuaggio."
+excerpt: "Il re che rende invisibili: per chi si muove nell’ombra."
 categories:
   - Sigilli
 header:
@@ -12,7 +12,7 @@ header:
   teaser_alt: "Sigillo di Bael"
 seo_title: "Bael"
 seo_title_exact: true
-seo_description: "Il primo dei 72 spiriti della Goetia: il sigillo, il significato e l'idea per un tatuaggio."
+seo_description: "Il re che rende invisibili: per chi si muove nell’ombra."
 ---
 
 ## Chi è Bael
@@ -30,5 +30,9 @@ Il sigillo è la “firma” grafica dello spirito: nella pratica descritta dal 
 ## Come tatuaggio
 
 Linee nette e geometriche, adatte a un lavoro in solo nero. Funziona su avambraccio, sterno o scapola. Chi lo sceglie lega al segno l’idea di ciò che resta nascosto: riservatezza, protezione, il muoversi senza farsi notare.
+
+## Perché tatuarlo
+
+Il re che rende invisibili: per chi si muove nell’ombra.
 
 *Contenuto storico e simbolico: non ci sono prove che sigilli o riti abbiano effetti reali.*

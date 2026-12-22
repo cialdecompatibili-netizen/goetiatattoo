@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-agares/
 ref: sigillo-agares
-excerpt: "The second of the 72 Goetia spirits: the sigil, its meaning and a tattoo idea."
+excerpt: "The duke on a crocodile who brings runaways back."
 categories:
   - Sigils
 header:
@@ -14,7 +14,7 @@ header:
   teaser_alt: "Sigil of Agares"
 seo_title: "Agares"
 seo_title_exact: true
-seo_description: "The second of the 72 Goetia spirits: the sigil, its meaning and a tattoo idea."
+seo_description: "The duke on a crocodile who brings runaways back."
 tr: tradotto
 ---
 
@@ -33,5 +33,9 @@ The sigil is the spirit’s graphic “signature”: in the practice described b
 ## As a tattoo
 
 A design of fine lines, well suited to solid black work on the forearm, calf or shoulder blade. Those who choose it may link it to return, languages and knowledge.
+
+## Why ink it
+
+The duke on a crocodile who brings runaways back.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*

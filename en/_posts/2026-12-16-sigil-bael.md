@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-bael/
 ref: sigillo-bael
-excerpt: "The first of the 72 Goetia spirits: the sigil, its meaning and a tattoo idea."
+excerpt: "The king who grants invisibility."
 categories:
   - Sigils
 header:
@@ -14,8 +14,8 @@ header:
   teaser_alt: "Sigil of Bael"
 seo_title: "Bael"
 seo_title_exact: true
-seo_description: "The first of the 72 Goetia spirits: the sigil, its meaning and a tattoo idea."
-tr: tradotto
+seo_description: "The king who grants invisibility."
+tr: da_aggiornare
 tr_hash: hl2eq
 ---
 
@@ -34,5 +34,9 @@ The sigil is the spirit’s graphic “signature”: in the practice described b
 ## As a tattoo
 
 Clean geometric lines, well suited to solid black work on the forearm, sternum or shoulder blade. Those who choose it link the mark to what stays hidden: privacy, protection, moving unnoticed.
+
+## Why ink it
+
+The king who grants invisibility.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*

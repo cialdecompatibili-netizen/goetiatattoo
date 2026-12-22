@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-vassago/
 ref: sigillo-vassago
-excerpt: "Goetia spirit no. 3: the sigil of Vassago as a tattoo idea."
+excerpt: "He finds hidden and lost things."
 categories:
   - Sigils
 header:
@@ -14,12 +14,16 @@ header:
   teaser_alt: "Sigil of Vassago"
 seo_title: "Vassago"
 seo_title_exact: true
-seo_description: "Goetia spirit no. 3: the sigil of Vassago as a tattoo idea."
+seo_description: "He finds hidden and lost things."
 tr: tradotto
 ---
 
 ## Who Vassago is
 
 Vassago is spirit no. 3 of the 72 listed in the **Ars Goetia**. The text calls this spirit a prince, commanding 26 legions. He finds hidden and lost things.
+
+## Why ink it
+
+He finds hidden and lost things.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*

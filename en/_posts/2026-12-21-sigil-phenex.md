@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-phenex/
 ref: sigillo-phenex
-excerpt: "Goetia spirit no. 37: the sigil of Phenex as a tattoo idea."
+excerpt: "The phoenix, a bird with a childÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s voice."
 categories:
   - Sigils
 header:
@@ -14,12 +14,16 @@ header:
   teaser_alt: "Sigil of Phenex"
 seo_title: "Phenex"
 seo_title_exact: true
-seo_description: "Goetia spirit no. 37: the sigil of Phenex as a tattoo idea."
+seo_description: "The phoenix, a bird with a childÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s voice."
 tr: tradotto
 ---
 
 ## Who Phenex is
 
 Phenex is spirit no. 37 of the 72 listed in the **Ars Goetia**. The text calls this spirit a marquis, commanding 20 legions. The phoenix, a bird with a child’s voice.
+
+## Why ink it
+
+The phoenix, a bird with a childÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s voice.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*

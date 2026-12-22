@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-berith/
 ref: sigillo-berith
-excerpt: "Goetia spirit no. 28: the sigil of Berith as a tattoo idea."
+excerpt: "A soldier in red wearing a golden crown."
 categories:
   - Sigils
 header:
@@ -14,12 +14,16 @@ header:
   teaser_alt: "Sigil of Berith"
 seo_title: "Berith"
 seo_title_exact: true
-seo_description: "Goetia spirit no. 28: the sigil of Berith as a tattoo idea."
+seo_description: "A soldier in red wearing a golden crown."
 tr: tradotto
 ---
 
 ## Who Berith is
 
 Berith is spirit no. 28 of the 72 listed in the **Ars Goetia**. The text calls this spirit a duke, commanding 26 legions. A soldier in red wearing a golden crown.
+
+## Why ink it
+
+A soldier in red wearing a golden crown.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*

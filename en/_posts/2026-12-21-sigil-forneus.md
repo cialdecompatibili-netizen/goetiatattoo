@@ -6,7 +6,7 @@ lang: en
 locale: en
 permalink: /en/blog/sigils/sigil-forneus/
 ref: sigillo-forneus
-excerpt: "Goetia spirit no. 30: the sigil of Forneus as a tattoo idea."
+excerpt: "A great sea monster who teaches languages."
 categories:
   - Sigils
 header:
@@ -14,12 +14,16 @@ header:
   teaser_alt: "Sigil of Forneus"
 seo_title: "Forneus"
 seo_title_exact: true
-seo_description: "Goetia spirit no. 30: the sigil of Forneus as a tattoo idea."
+seo_description: "A great sea monster who teaches languages."
 tr: tradotto
 ---
 
 ## Who Forneus is
 
 Forneus is spirit no. 30 of the 72 listed in the **Ars Goetia**. The text calls this spirit a marquis, commanding 29 legions. A great sea monster who teaches languages.
+
+## Why ink it
+
+A great sea monster who teaches languages.
 
 *Historical and symbolic content: there is no evidence that sigils or rituals have real effects.*
