@@ -6,7 +6,7 @@
 (function(){
 const C={
   servizi:{dir:'_servizi',nome:'Servizio',plur:'Servizi',icon:'🛠',ord:'ordine',ordLabel:'Ordine (1 = primo)'},
-  progetti:{dir:'_progetti',nome:'Progetto',plur:'Progetti',icon:'🏗',ord:'importance',ordLabel:'Importanza (1 = primo)'}
+  progetti:{url:'opere',dir:'_progetti',nome:'Prodotto',plur:'Opere',icon:'🖼',ord:'importance',ordLabel:'Importanza (1 = primo)'}
 };
 const st={servizi:{path:null},progetti:{path:null}};
 const $=id=>document.getElementById(id);
@@ -19,7 +19,7 @@ function build(k){
   <div class="page-title">${c.icon} ${c.plur}</div>
   <div id="c-${k}-lista-view">
     <div style="margin-bottom:16px"><button class="btn btn-primary" onclick="collNuovo('${k}')">✚ Nuovo ${c.nome.toLowerCase()}</button></div>
-    <div class="card"><div class="card-title" style="display:flex;justify-content:space-between">${c.plur} pubblicati <button class="btn btn-secondary btn-sm" onclick="collCarica('${k}')">↻ Aggiorna</button></div>
+    <div class="card"><div class="card-title" style="display:flex;justify-content:space-between">Elenco ${c.plur.toLowerCase()} <button class="btn btn-secondary btn-sm" onclick="collCarica('${k}')">↻ Aggiorna</button></div>
     <div id="c-${k}-lista"><em style="color:#bbb;font-size:13px">Caricamento...</em></div></div>
   </div>
   <div id="c-${k}-editor-view" style="display:none">
@@ -31,6 +31,7 @@ function build(k){
         <div class="field"><label>Mostra in home</label><select id="c-${k}-home"><option value="true">Sì</option><option value="false">No</option></select></div>
       </div>
       <div class="field"><label>Descrizione breve <span class="hint" style="display:inline">mostrata nella card in home</span></label><input type="text" id="c-${k}-desc"></div>
+      <div class="field"><label>Foto <span class="hint" style="display:inline">nome della foto caricata dalla pagina Foto, senza .jpg</span></label><input type="text" id="c-${k}-foto"></div>
       <div class="field"><label>Titolo SEO <span class="hint" style="display:inline">titolo per Google, max 60 caratteri</span></label><input type="text" id="c-${k}-seot"></div>
       <div class="field"><label>Descrizione SEO <span class="hint" style="display:inline">testo sotto il titolo su Google, max 155 caratteri</span></label><input type="text" id="c-${k}-seod"></div>
       <div class="field"><label>Domande frequenti <span class="hint" style="display:inline">una per riga, nel formato: Domanda | Risposta</span></label><textarea class="sm" id="c-${k}-faq" style="min-height:140px"></textarea></div>
@@ -84,7 +85,7 @@ window.collCarica=async function(k){
   <table class="wp-list"><thead><tr><th class="wp-th"></th><th>Titolo</th><th>${k==='servizi'?'Ordine':'Importanza'}</th><th>In home</th></tr></thead><tbody>`+
   rows.map(x=>`<tr data-q="${h((x.title+' '+x.nome).toLowerCase())}"><td class="wp-th"><div>${x.foto&&L?`<img loading="lazy" alt="" src="${L.url(x.foto)}">`:''}</div></td>
     <td><a class="wp-t" onclick="collModifica('${k}','${x.f.path}')">${h(x.title)}</a>
-    <div class="wp-ra"><a onclick="collModifica('${k}','${x.f.path}')">Modifica</a> | <a class="del" onclick="collElimina('${k}','${x.f.path}','${x.f.sha}')">Elimina</a> | <a href="${base}${k}/${x.nome}/" target="_blank" rel="noopener">Visualizza</a></div></td>
+    <div class="wp-ra"><a onclick="collModifica('${k}','${x.f.path}')">Modifica</a> | <a class="del" onclick="collElimina('${k}','${x.f.path}','${x.f.sha}')">Elimina</a> | <a href="${base}${C[k].url||k}/${x.nome}/" target="_blank" rel="noopener">Visualizza</a></div></td>
     <td class="wp-n">${x.ord===99?'–':x.ord}</td><td class="wp-n">${x.home?'Sì':'No'}</td></tr>`).join('')+
   `</tbody></table><div class="hint" style="margin-top:8px">${rows.length} ${rows.length===1?C[k].nome.toLowerCase():C[k].plur.toLowerCase()}</div>`;
 };

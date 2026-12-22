@@ -92,7 +92,7 @@ collections:
     permalink: /servizi/:name/
   progetti:
     output: true
-    permalink: /progetti/:name/
+    permalink: /opere/:name/
 
 # _pages/ contiene le pagine del sito (il tema non le vede se non e' elencata qui).
 include:
