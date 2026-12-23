@@ -3,7 +3,7 @@
     "id": "hero",
     "nome": "hero",
     "enabled": true,
-    "html": "<section class=\"gt gt-hero\"><svg class=\"gt-star\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"48\"/><polygon points=\"50.0,4.0 77.0,87.2 6.3,35.8 93.7,35.8 23.0,87.2\"/></svg><div class=\"gt-arco\"><img src=\"__BASEURL__/assets/images/flash/capra.webp\" alt=\"Crowned three-eyed demon goat\"></div><h1>Your sigil, drawn for you</h1><p>Dark and esoteric tattoos. Choose one of the Goetia sigils or bring us your own idea.</p><p class=\"gt-act\"><a class=\"gt-btn\" href=\"__BASEURL__/en/contatti/\">Request your design</a><a class=\"gt-btn gt-o\" href=\"__BASEURL__/blog/sigilli/\">See the sigils</a><a class=\"gt-btn gt-o\" href=\"https://www.instagram.com/goetiatattoostudio/\">Instagram</a></p></section>"
+    "html": "<section class=\"gt gt-hero\"><svg class=\"gt-star\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"48\"/><polygon points=\"50.0,4.0 77.0,87.2 6.3,35.8 93.7,35.8 23.0,87.2\"/></svg><div class=\"gt-arco\"><img src=\"__BASEURL__/assets/images/flash/capra.webp\" alt=\"Crowned three-eyed demon goat\"></div><h1>Your sigil, drawn for you</h1><p>Dark and esoteric tattoos. Choose one of the Goetia sigils or bring us your own idea.</p><p class=\"gt-act\"><a class=\"gt-btn\" href=\"__BASEURL__/en/contatti/\">Request your design</a><a class=\"gt-btn gt-o\" href=\"__BASEURL__/en/blog/sigils/\">See the sigils</a><a class=\"gt-btn gt-o\" href=\"https://www.instagram.com/goetiatattoostudio/\">Instagram</a></p></section>"
   },
   {
     "id": "offerta",
