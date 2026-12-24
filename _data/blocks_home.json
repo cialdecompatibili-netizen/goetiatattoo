@@ -3,13 +3,7 @@
     "id": "hero",
     "nome": "hero",
     "enabled": true,
-    "html": "<section class=\"gt gt-hero\"><svg class=\"gt-star\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"48\"/><polygon points=\"50.0,4.0 77.0,87.2 6.3,35.8 93.7,35.8 23.0,87.2\"/></svg><div class=\"gt-arco\"><img src=\"__BASEURL__/assets/images/flash/capra.webp\" alt=\"Capra demoniaca incoronata con tre occhi\"></div><h1>Il tuo sigillo, disegnato per te</h1><p>Tatuaggi dark ed esoterici. Scegli un sigillo della Goetia o portaci la tua idea.</p><p class=\"gt-act\"><a class=\"gt-btn\" href=\"__BASEURL__/contatti/\">Richiedi il tuo disegno</a><a class=\"gt-btn gt-o\" href=\"__BASEURL__/blog/sigilli/\">Guarda i sigilli</a><a class=\"gt-btn gt-o\" href=\"https://www.instagram.com/goetiatattoostudio/\">Instagram</a></p></section>"
-  },
-  {
-    "id": "offerta",
-    "nome": "offerta",
-    "enabled": true,
-    "html": "<section class=\"gt\"><h2>Cosa puoi chiedere</h2><ol><li><b>Flash.</b> Disegni pronti da tatuare.</li><li><b>Su misura.</b> Un tatuaggio disegnato da zero per te.</li><li><b>Solo disegno.</b> Ovunque tu sia, da portare al tuo tatuatore.</li></ol></section>"
+    "html": "<section class=\"gt gt-hero\"><svg class=\"gt-star\" viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"48\"/><polygon points=\"50.0,4.0 77.0,87.2 6.3,35.8 93.7,35.8 23.0,87.2\"/></svg><div class=\"gt-arco\"><img src=\"__BASEURL__/assets/images/flash/capra.webp\" alt=\"Capra demoniaca incoronata con tre occhi\"></div><h1>Goetia Tattoo Studio</h1><p>Tatuaggi dark fantasy, gotici ed esoterici: inchiostro nero, linee incise e simboli scelti con te.</p><p class=\"gt-act\"><a class=\"gt-btn\" href=\"__BASEURL__/contatti/\">Prenota una consulenza</a><a class=\"gt-btn gt-o\" href=\"https://www.instagram.com/goetiatattoostudio/\">Instagram</a></p></section>"
   },
   {
     "id": "flash",
@@ -18,15 +12,15 @@
     "html": "<section class=\"gt\"><h2>I flash</h2><p>Soggetti di partenza: scegline uno o usalo come spunto per il tuo.</p><div class=\"gt-flash\"><figure><img src=\"__BASEURL__/assets/images/flash/angelo.webp\" alt=\"Madonna alata\" loading=\"lazy\"><figcaption>Madonna alata</figcaption></figure><figure><img src=\"__BASEURL__/assets/images/flash/cuore.webp\" alt=\"Cuore trafitto\" loading=\"lazy\"><figcaption>Cuore trafitto</figcaption></figure><figure><img src=\"__BASEURL__/assets/images/flash/drago.webp\" alt=\"Drago e spada\" loading=\"lazy\"><figcaption>Drago e spada</figcaption></figure><figure><img src=\"__BASEURL__/assets/images/flash/clessidra.webp\" alt=\"Clessidra\" loading=\"lazy\"><figcaption>Clessidra</figcaption></figure><figure><img src=\"__BASEURL__/assets/images/flash/teschio.webp\" alt=\"Ariete fiorito\" loading=\"lazy\"><figcaption>Ariete fiorito</figcaption></figure><figure><img src=\"__BASEURL__/assets/images/flash/occhio.webp\" alt=\"Occhio che piange\" loading=\"lazy\"><figcaption>Occhio che piange</figcaption></figure><figure><img src=\"__BASEURL__/assets/images/flash/sigillo.webp\" alt=\"Sigillo\" loading=\"lazy\"><figcaption>Sigillo</figcaption></figure></div></section>"
   },
   {
-    "id": "rito",
-    "nome": "rito",
-    "enabled": true,
-    "html": "<section class=\"gt\"><h2>Come funziona</h2><ol><li><b>L’idea.</b> Ci racconti il soggetto, la zona e la misura.</li><li><b>Il disegno.</b> Lo prepariamo e lo correggiamo insieme.</li><li><b>La seduta.</b> Ago, inchiostro e istruzioni per curare il tatuaggio.</li></ol><p class=\"gt-act\"><a class=\"gt-btn\" href=\"__BASEURL__/contatti/\">Richiedi il tuo disegno</a></p></section>"
-  },
-  {
     "id": "goetia",
     "nome": "goetia",
     "enabled": true,
-    "html": "<section class=\"gt gt-libro\"><h2>Il nome</h2><p>L’Ars Goetia è la prima parte della Piccola chiave di Salomone, un grimorio compilato nel Seicento. Elenca 72 spiriti, ognuno con un nome, un rango e un sigillo.</p><p>Da quei sigilli, dalle incisioni antiche e dall’iconografia gotica nasce l’immaginario dello studio.</p></section>"
+    "html": "<section class=\"gt gt-libro\"><h2>Perché Goetia</h2><p>L’Ars Goetia è la prima parte della Piccola chiave di Salomone, un grimorio compilato nel Seicento. Elenca 72 spiriti, ognuno con un nome, un rango e un sigillo.</p><p>Da quei sigilli, dalle incisioni antiche e dall’iconografia gotica nasce l’immaginario dello studio.</p></section>"
+  },
+  {
+    "id": "rito",
+    "nome": "rito",
+    "enabled": true,
+    "html": "<section class=\"gt\"><h2>Il rito, in tre passi</h2><ol><li><b>L’idea.</b> Ci racconti il soggetto, la zona e la misura.</li><li><b>Il disegno.</b> Lo prepariamo e lo correggiamo insieme.</li><li><b>La seduta.</b> Ago, inchiostro e istruzioni per curare il tatuaggio.</li></ol><p class=\"gt-act\"><a class=\"gt-btn\" href=\"__BASEURL__/contatti/\">Prenota una consulenza</a></p></section>"
   }
 ]
